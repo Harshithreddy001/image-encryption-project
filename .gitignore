@@ -1,0 +1,4 @@
+venv/
+secret.key
+salt.bin
+__pycache__/
